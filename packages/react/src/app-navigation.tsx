@@ -15,6 +15,21 @@ export const navigation = [
     ],
   },
   {
+    text: 'Discussion papers',
+    icon: 'user',
+    path: '',
+    items: [
+      {
+        text: 'My Papers',
+        path: '/dp-my-papers',
+      },
+      {
+        text: 'My Submissions',
+        path: '/dp-my-submissions',
+      },
+    ],
+  },
+  {
     text: 'Planning',
     icon: 'event',
     path: '',
